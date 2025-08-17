@@ -1,5 +1,6 @@
 import java.util.Scanner;
-class MultiplesOfANumber {
+class MultiplesOfANumber 
+{
     public static void main(String[] args) 
     {
         Scanner scan = new Scanner(System.in);
@@ -8,7 +9,7 @@ class MultiplesOfANumber {
         for(int i=1; (n*i)<=1000;i++)
         {
             System.out.println(n*i);
-        }
-        
+        }        
     }
 }
+
